@@ -1,0 +1,42 @@
+{
+ "instance": "madrid_n1000_k3",
+ "n": 1000,
+ "method": "sa_assign",
+ "budget_s": 0.1,
+ "replica": 4,
+ "seed": 1878485882,
+ "threads": 1,
+ "best_known": 50499.72163803455,
+ "best_known_proven": false,
+ "ratio": null,
+ "reached_best_known": false,
+ "time_to_best": null,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": false,
+ "best_cost": null,
+ "best_assignment": null,
+ "curve": [],
+ "late_curve": [
+  [
+   0.13260520796757191,
+   73850.36861931218
+  ]
+ ],
+ "best_cost_any": 73850.36861931218,
+ "wall_s": 0.13260787492617965,
+ "overrun_s": 0.03260787492617964,
+ "grace_s": 0.010000000000000002,
+ "stopped_early": false,
+ "setup_s": 0.057412790949456394,
+ "levels": [
+  {
+   "sweeps": 10,
+   "sweeps_done": 3,
+   "reads": 8,
+   "wall_s": 0.07518991699907929
+  }
+ ]
+}

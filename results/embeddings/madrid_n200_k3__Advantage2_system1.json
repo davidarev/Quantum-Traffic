@@ -1,0 +1,24 @@
+{
+ "instance": "madrid_n200_k3",
+ "n_vars": 600,
+ "n_edges": 6538,
+ "attempts": [
+  {
+   "seed": 1,
+   "found": false,
+   "wall_s": 603.6981655419804
+  },
+  {
+   "seed": 2,
+   "found": false,
+   "wall_s": 604.1362661250168
+  },
+  {
+   "seed": 3,
+   "found": false,
+   "wall_s": 602.4718571669655
+  }
+ ],
+ "found": false,
+ "solver": "Advantage2_system1"
+}

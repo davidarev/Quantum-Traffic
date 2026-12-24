@@ -1,0 +1,74 @@
+{
+ "instance": "madrid_n20_k3",
+ "n": 20,
+ "method": "greedy_ils",
+ "budget_s": 0.1,
+ "replica": 3,
+ "seed": 1636275450,
+ "threads": 1,
+ "best_known": 876.2694586784021,
+ "best_known_proven": true,
+ "ratio": 1.0,
+ "reached_best_known": true,
+ "time_to_best": 0.0008032079786062241,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 876.2694586784021,
+ "best_assignment": [
+  1,
+  0,
+  1,
+  2,
+  2,
+  0,
+  1,
+  2,
+  0,
+  1,
+  0,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  2
+ ],
+ "curve": [
+  [
+   7.61660048738122e-05,
+   988.0884578991856
+  ],
+  [
+   0.00020645803306251764,
+   951.6109686029172
+  ],
+  [
+   0.0005121250869706273,
+   940.029097911794
+  ],
+  [
+   0.0006989160319790244,
+   932.7574305828009
+  ],
+  [
+   0.0008032079786062241,
+   876.2694586784021
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 876.2694586784021,
+ "wall_s": 0.0008048750460147858,
+ "overrun_s": 0.0,
+ "grace_s": 0.010000000000000002,
+ "stopped_early": true,
+ "setup_s": 0.00010787497740238905,
+ "iterations": 12,
+ "accepted": 4,
+ "s_max": 2
+}

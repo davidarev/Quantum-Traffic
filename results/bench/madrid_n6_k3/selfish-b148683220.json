@@ -1,0 +1,23 @@
+{
+ "instance": "madrid_n6_k3",
+ "solver": "selfish",
+ "seed": 826828850,
+ "total_s": 5.520798731595278e-05,
+ "wall_s": 0.0,
+ "reads": 1,
+ "costs": [
+  1319.365767
+ ],
+ "violations": [
+  0
+ ],
+ "best_cost": 1319.3657669161826,
+ "best_assignment": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}

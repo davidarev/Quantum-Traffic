@@ -1,0 +1,422 @@
+{
+ "madrid_n6_k3_w0600": {
+  "best_cost": 370.0525673355786,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   2,
+   0,
+   2,
+   2,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 711.4012938740245,
+  "lam_critical": 223.9930475372006,
+  "lam_maxmin": 415.49382406711345,
+  "n_qubits": 34,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w1200": {
+  "best_cost": 545.7120170483565,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 649.5914390950475,
+  "lam_critical": 230.79315469186508,
+  "lam_maxmin": 340.6518685531587,
+  "n_qubits": 39,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w1800": {
+  "best_cost": 332.9089150780294,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 530.6805356993664,
+  "lam_critical": 190.78223202431218,
+  "lam_maxmin": 312.9632002185133,
+  "n_qubits": 33,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w2400": {
+  "best_cost": 250.04568230321252,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 881.2011339092851,
+  "lam_critical": 154.2230014550371,
+  "lam_maxmin": 421.85265530360175,
+  "n_qubits": 28,
+  "max_chain": 2,
+  "excluded": null
+ },
+ "madrid_n6_k3_w3000": {
+  "best_cost": 725.6264597207751,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   2,
+   2,
+   1,
+   0,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1339.7844316128385,
+  "lam_critical": 275.3024485223327,
+  "lam_maxmin": 459.3163164525913,
+  "n_qubits": 39,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w3300": {
+  "best_cost": 787.064894790916,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   1,
+   2,
+   1,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1153.3280621967172,
+  "lam_critical": 330.0525120546388,
+  "lam_maxmin": 492.2587356040026,
+  "n_qubits": 39,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w3900": {
+  "best_cost": 433.5414245445627,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   2,
+   0,
+   1,
+   2,
+   0,
+   1
+  ],
+  "n_optimal": 2,
+  "selfish_cost": 757.388175507665,
+  "lam_critical": 201.64491020975447,
+  "lam_maxmin": 424.08554737224677,
+  "n_qubits": 39,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w4200": {
+  "best_cost": 628.7209931898306,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   1,
+   0,
+   1,
+   2,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 903.7050004068146,
+  "lam_critical": 277.29320945765085,
+  "lam_maxmin": 445.466666394389,
+  "n_qubits": 39,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w4500": {
+  "best_cost": 582.9743393521012,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   2,
+   0,
+   2,
+   0,
+   2
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1687.1929490519142,
+  "lam_critical": 289.93931972890596,
+  "lam_maxmin": 759.7917858090282,
+  "n_qubits": 37,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n6_k3_w4800": {
+  "best_cost": 335.2892214097383,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 816.6633560187597,
+  "lam_critical": 172.92977447432122,
+  "lam_maxmin": 409.2763477729204,
+  "n_qubits": 31,
+  "max_chain": 2,
+  "excluded": null
+ },
+ "madrid_n8_k3_w0600": {
+  "best_cost": 1284.4635670877922,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   0,
+   2,
+   1,
+   2,
+   2,
+   0,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 2635.2744424983985,
+  "lam_critical": 403.2173726515133,
+  "lam_maxmin": 811.5177501886287,
+  "n_qubits": 59,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w1200": {
+  "best_cost": 336.56795768678944,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   2,
+   2,
+   1,
+   1,
+   0,
+   1,
+   2,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1042.0339438433473,
+  "lam_critical": 92.18388267747991,
+  "lam_maxmin": 246.67530723974767,
+  "n_qubits": 40,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w1800": {
+  "best_cost": 224.08305948845236,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   1,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 677.7674342153625,
+  "lam_critical": 91.21983235774678,
+  "lam_maxmin": 363.85290573333293,
+  "n_qubits": 43,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w2400": {
+  "best_cost": 673.0373842341896,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   2,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1127.2076219446626,
+  "lam_critical": 231.77895648513754,
+  "lam_maxmin": 451.39548339821636,
+  "n_qubits": 59,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w3000": {
+  "best_cost": 451.0148652821947,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   2,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1138.3898404568652,
+  "lam_critical": 171.01700480414297,
+  "lam_maxmin": 626.5324045621867,
+  "n_qubits": 41,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w3300": {
+  "best_cost": 369.1510025733887,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   1,
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   0
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1794.6517670999788,
+  "lam_critical": 117.44920706944004,
+  "lam_maxmin": 512.569940379999,
+  "n_qubits": 40,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w3900": {
+  "best_cost": 282.9342663472389,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   1,
+   2,
+   1,
+   1,
+   0,
+   2,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1525.032698679347,
+  "lam_critical": 124.11904470911395,
+  "lam_maxmin": 322.9637710855345,
+  "n_qubits": 37,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w4200": {
+  "best_cost": 672.3300293167977,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2,
+   0,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 994.3515838733401,
+  "lam_critical": 199.98270671324872,
+  "lam_maxmin": 415.47553995676253,
+  "n_qubits": 62,
+  "max_chain": 3,
+  "excluded": null
+ },
+ "madrid_n8_k3_w4500": {
+  "best_cost": 306.74235225902703,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   2,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1259.2339385062678,
+  "lam_critical": 100.83233878064539,
+  "lam_maxmin": 472.63226943866175,
+  "n_qubits": 36,
+  "max_chain": 2,
+  "excluded": null
+ },
+ "madrid_n8_k3_w4800": {
+  "best_cost": 547.7003755171631,
+  "proven": true,
+  "source": "enumeration",
+  "assignment": [
+   0,
+   0,
+   1,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "n_optimal": 1,
+  "selfish_cost": 1182.3677124632468,
+  "lam_critical": 234.4385085226736,
+  "lam_maxmin": 326.12874202758485,
+  "n_qubits": 54,
+  "max_chain": 3,
+  "excluded": null
+ }
+}

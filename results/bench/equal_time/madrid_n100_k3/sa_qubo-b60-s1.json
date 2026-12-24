@@ -1,0 +1,299 @@
+{
+ "instance": "madrid_n100_k3",
+ "n": 100,
+ "method": "sa_qubo",
+ "budget_s": 60.0,
+ "replica": 1,
+ "seed": 929815054,
+ "threads": 1,
+ "best_known": 4736.6196172752025,
+ "best_known_proven": false,
+ "ratio": 1.043390051312997,
+ "reached_best_known": false,
+ "time_to_best": null,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 4942.141785518922,
+ "best_assignment": [
+  0,
+  2,
+  2,
+  2,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  2,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  1,
+  0,
+  1,
+  2,
+  0,
+  0,
+  0,
+  1,
+  2,
+  0,
+  2,
+  2,
+  0,
+  0,
+  1,
+  2,
+  2,
+  1,
+  0,
+  1,
+  1,
+  2,
+  1,
+  0,
+  2,
+  0,
+  1,
+  1,
+  0,
+  0,
+  1,
+  1,
+  2,
+  0,
+  2,
+  0,
+  0,
+  2,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  2,
+  0,
+  2,
+  1,
+  1,
+  0
+ ],
+ "curve": [
+  [
+   0.006515040993690491,
+   5709.049141084155
+  ],
+  [
+   0.03525412501767278,
+   5653.045654745713
+  ],
+  [
+   0.05948637495748699,
+   5534.000907244478
+  ],
+  [
+   0.10290020797401667,
+   5140.9041949689945
+  ],
+  [
+   1.2885805409168825,
+   5120.293833351262
+  ],
+  [
+   9.898085332941264,
+   5089.008857121522
+  ],
+  [
+   19.67407679092139,
+   5004.70346030129
+  ],
+  [
+   39.59610233292915,
+   4942.141785518922
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 4942.141785518922,
+ "wall_s": 60.00202925002668,
+ "overrun_s": 0.002029250026680529,
+ "grace_s": 3.005,
+ "stopped_early": false,
+ "setup_s": 0.0014605829492211342,
+ "levels": [
+  {
+   "sweeps": 100,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.005054041976109147
+  },
+  {
+   "sweeps": 200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.006197624956257641
+  },
+  {
+   "sweeps": 400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.008758542011491954
+  },
+  {
+   "sweeps": 800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.013776791049167514
+  },
+  {
+   "sweeps": 1600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.024230374954640865
+  },
+  {
+   "sweeps": 3200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.043412166996859014
+  },
+  {
+   "sweeps": 6400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.08326554193627089
+  },
+  {
+   "sweeps": 12800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.16035575000569224
+  },
+  {
+   "sweeps": 25600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.3153750420315191
+  },
+  {
+   "sweeps": 51200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.6266750840004534
+  },
+  {
+   "sweeps": 102400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 1.229191833990626
+  },
+  {
+   "sweeps": 204800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 2.4398570409975946
+  },
+  {
+   "sweeps": 409600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 4.940447666100226
+  },
+  {
+   "sweeps": 819200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 9.77598733396735
+  },
+  {
+   "sweeps": 1638400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 19.922022333019413
+  },
+  {
+   "sweeps": 1510226,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 17.822691915906034
+  },
+  {
+   "sweeps": 196848,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 2.3787777500692755
+  },
+  {
+   "sweeps": 15075,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.186572749982588
+  },
+  {
+   "sweeps": 1151,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.017864541965536773
+  }
+ ],
+ "lam": "per_vehicle"
+}

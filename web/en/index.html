@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<title>Quantum traffic: Madrid on an annealing processor</title>
+<meta name="description" content="Spreading cars across Madrid as a QUBO problem: real data, a D-Wave quantum processor, good classical algorithms and an honest conclusion.">
+<link rel="canonical" href="https://quantum.davidarevalo.com/traffic/en/">
+<link rel="alternate" hreflang="es" href="https://quantum.davidarevalo.com/traffic/">
+<link rel="alternate" hreflang="en" href="https://quantum.davidarevalo.com/traffic/en/">
+<link rel="alternate" hreflang="x-default" href="https://quantum.davidarevalo.com/traffic/">
+<script src="../js/lang.js"></script>
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#06191F">
+<link rel="preload" href="../fonts/saira-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="module" src="../js/app.js"></script>
+</head>
+<body id="top">
+<header class="top"><div class="wrap"><a class="brand" href="#top">quantum-traffic</a>
+<nav aria-label="Sections"><a href="#juega">Play</a><a href="#formula">Formula</a><a href="#chip">Chip</a><a href="#resultados">Results</a><a href="#sumo">Simulator</a><a href="#conclusiones">Conclusions</a></nav>
+<a class="lang" id="lang-switch" href="../" lang="es" hreflang="es" aria-label="ENG · Switch language to Spanish"><span class="code" aria-hidden="true"><b>[</b>ENG<b>]</b></span><span class="flagbox" aria-hidden="true"><svg viewBox="0 0 50 30"><rect width="50" height="30" fill="#012169"/><path d="M0 0 50 30M50 0 0 30" stroke="#fff" stroke-width="6"/><path d="M0 0 50 30M50 0 0 30" stroke="#C8102E" stroke-width="2.5"/><path d="M25 0V30M0 15H50" stroke="#fff" stroke-width="10"/><path d="M25 0V30M0 15H50" stroke="#C8102E" stroke-width="6"/></svg></span></a>
+</div></header>
+<main>
+<section class="hero">
+  <div class="stage"><canvas id="flow" role="img" aria-label="3D map of Madrid: a hundred cars on their fastest route between 08:30 and 08:40"></canvas></div>
+  <div class="wrap copy">
+    <h1>If everyone takes the fast route, it stops being fast</h1>
+    <p class="lead">A hundred cars from Madrid's rush hour, each on its best route. Spreading them out is a combinatorial problem: I solved it on a real quantum processor and with classical algorithms. Here is what came out, including what did not work.</p>
+  </div>
+  <div class="wrap console">
+    <dl class="gauges"><div><dt>Time</dt><dd id="clock">08:32</dd></div><div><dt>On the road</dt><dd id="live">0</dd></div><div class="amber"><dt>Bunched up</dt><dd id="close">0</dd></div></dl>
+    <p class="key" id="key">Height is time: each car drives along the street and leaves a thread that rises. In amber, two cars in the same place at the same time. Drag to rotate.</p>
+    <div class="row"><div class="seg" id="hero-view" role="radiogroup" aria-label="View"></div><button id="play" type="button">Pause</button></div>
+  </div>
+</section>
+
+<section id="juega"><div class="wrap">
+  <div class="head"><h2>Six cars, three routes, 729 assignments</h2>
+  <p class="lead">They all set off from around Alfonso XII. Route A is the fastest for each one; B and C take a detour. The cost adds up the seconds of detour and a penalty for every moment two cars are too close.</p></div>
+  <div class="cols flip">
+    <figure><div class="stage"><canvas id="game" role="img" aria-label="Routes chosen for the six cars and conflict points"></canvas><div class="seg over" id="game-view" role="radiogroup" aria-label="View"></div></div>
+    <figcaption>Height is time: each thread starts at the top, at departure, and comes down to arrival, where the car's number is. Each amber light is a moment when two cars are too close; the bigger it is, the more it penalises. Two threads that cross on the map at different heights do not collide: they pass at different times.</figcaption></figure>
+    <div>
+      <div aria-live="polite"><div class="big"><span id="cost"></span><small>cost</small></div><div class="meter"><i id="bar"></i></div><p id="verdict"></p></div>
+      <ul class="cars" id="cars"></ul>
+      <div class="row"><button id="g-self" type="button">Everyone on A</button><button id="g-solve" type="button">Let an algorithm solve it</button></div>
+      <p class="small" id="solve-note">This is simulated annealing in your browser. No quantum computer is called.</p>
+    </div>
+  </div>
+</div></section>
+
+<div class="cold">
+<section id="formula"><div class="wrap">
+  <div class="head"><h2>Traffic, in a matrix</h2>
+  <p class="lead">One variable for each pair of car and route: 18 in total, set to 1 if the car goes that way. Each cell says how much it costs to have two variables on at once.</p></div>
+  <div class="cols">
+    <div>
+      <p>The processor does not understand the rule “each car, a single route”. It has to be paid for inside the matrix: a penalty λ that punishes taking two routes or none.</p>
+      <p>Raise λ and watch the matrix. The hardware's range is fixed, so the more the rule weighs, the less the traffic costs can be told apart.</p>
+      <label class="dial" for="lam">λ = <span id="lamv"></span> s</label>
+      <input type="range" id="lam" min="0" max="1000" step="1" value="146">
+      <div class="row" id="lamp"></div>
+      <dl class="stats"><div><dt>Largest conflict</dt><dd id="hmax"></dd></div><div><dt>Median conflict</dt><dd id="hmed"></dd></div><div><dt>Noise (assumed)</dt><dd>≈ 1–2%</dd></div></dl>
+      <figcaption>The first two, as a % of the chip's maximum coupling if the rule fills the whole range. On the real machine the qubit chains compress it even more.</figcaption>
+    </div>
+    <figure><canvas id="heat" class="heat" role="img" aria-label="Heat map of the 18 by 18 QUBO matrix"></canvas>
+    <figcaption id="heatcap">Hover over a cell to see which cars clash and how many times.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="chip"><div class="wrap">
+  <div class="head"><h2>Eighteen variables, 32 qubits</h2>
+  <p class="lead">Each segment is a qubit of Advantage2; only those that cross or follow one another are connected. Since there are no wires between all of them, some variables are spread over chains of two or three qubits.</p></div>
+  <div class="cols flip">
+    <figure><canvas id="chipc" role="img" aria-label="The chip's 4,547 qubits with the 32 in use highlighted"></canvas>
+    <div class="row" style="margin-top:14px"><button id="zoom" type="button" aria-pressed="false">Show the whole chip</button></div>
+    <figcaption id="chipcap"></figcaption></figure>
+    <div>
+      <h3>What the real machine returns</h3>
+      <p>It does not give one answer: it gives thousands of reads, each a possible assignment. These are 2,000 per configuration, measured in December 2026.</p>
+      <div class="row" id="csb" role="radiogroup" aria-label="Chain strength"></div>
+      <div class="row" id="lamb" role="radiogroup" aria-label="Value of λ" style="margin-top:10px"></div>
+      <div id="hist" style="margin-top:24px"></div>
+      <p id="histnote" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="resultados"><div class="wrap">
+  <div class="head"><h2>Does quantum win? No</h2>
+  <p class="lead">With six cars the QPU finds the optimum. So does a laptop, trying all 729 combinations in a tenth of a millisecond. With twenty cars the QPU found it in 1 of 42,000 reads; with fifty or more, never.</p></div>
+  <div class="half">
+    <div><h3>Distance to the best known assignment</h3><div id="c-quality"></div></div>
+    <div><h3>Reads where each car has exactly one route</h3><div id="c-feas"></div></div>
+  </div>
+  <figcaption>First campaign: 1,000 reads for each combination of settings. The optimum for twenty cars showed up later, with better tuned chains and more reads.</figcaption>
+  <div class="cols gap"><div id="d-text"></div><figure><div id="d-chart"></div><figcaption id="d-cap"></figcaption></figure></div>
+</div></section>
+
+</div>
+<section id="sumo"><div class="wrap">
+  <div class="head"><h2>And do you get there sooner?</h2><p class="lead" id="sumo-lead"></p></div>
+  <div class="half" id="sim"></div>
+  <div class="transport"><button id="sim-play" type="button">Pause</button><output id="sim-time">08:45</output><input type="range" id="sim-t" min="0" max="3200" step="1" value="900" aria-label="Simulation time"><div class="seg" id="sim-view" role="radiogroup" aria-label="View"></div></div>
+  <figcaption class="wide" id="sim-cap"></figcaption>
+  <div class="cols flip gap"><figure><h3>Change in mean travel time compared with “everyone on the fastest”</h3><div id="sumo-chart"></div><figcaption id="sumo-cap"></figcaption></figure><div id="sumo-text"></div></div>
+</div></section>
+
+<section id="conclusiones"><div class="wrap">
+  <div class="head"><h2>What I take away</h2></div>
+  <ul class="list" id="concl"></ul>
+  <div class="limits"><h3>Limits</h3><p>The instances are groups picked for being conflict-heavy, not just any cars. The QUBO cost is computed in free flow. The simulated network only takes part of the real traffic before locking up. Everything was measured on a single processor.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Based on Rusnáková, Chovanec and Gazda, <a href="https://arxiv.org/abs/2510.06053">arXiv:2510.06053</a>. Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL). Traffic data: Madrid City Council open data portal. This page is static: no button calls D-Wave.</div></footer>
+<div class="tip" id="tip" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+ "instance": "madrid_n10_k3",
+ "solver": "greedy",
+ "seed": 1760914804,
+ "total_s": 6.029196083545685e-05,
+ "wall_s": 4.095793701708317e-05,
+ "reads": 1,
+ "costs": [
+  483.403882
+ ],
+ "violations": [
+  0
+ ],
+ "best_cost": 483.4038824805334,
+ "best_assignment": [
+  0,
+  1,
+  1,
+  2,
+  2,
+  0,
+  1,
+  0,
+  0,
+  1
+ ]
+}

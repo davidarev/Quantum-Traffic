@@ -1,0 +1,26 @@
+{
+ "instance": "madrid_n6_k3",
+ "solver": "enumeration",
+ "seed": 1665915175,
+ "total_s": 0.00013091694563627243,
+ "wall_s": 0.00010379194281995296,
+ "reads": 1,
+ "lower_bound": 268.6595526330998,
+ "n_feasible_states": 729,
+ "second_best": 280.8977228202739,
+ "costs": [
+  268.659553
+ ],
+ "violations": [
+  0
+ ],
+ "best_cost": 268.6595526330998,
+ "best_assignment": [
+  1,
+  0,
+  1,
+  2,
+  2,
+  0
+ ]
+}

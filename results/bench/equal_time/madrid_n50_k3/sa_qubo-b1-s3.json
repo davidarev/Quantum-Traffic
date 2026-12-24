@@ -1,0 +1,195 @@
+{
+ "instance": "madrid_n50_k3",
+ "n": 50,
+ "method": "sa_qubo",
+ "budget_s": 1.0,
+ "replica": 3,
+ "seed": 1553665141,
+ "threads": 1,
+ "best_known": 1790.4719611694086,
+ "best_known_proven": true,
+ "ratio": 1.0798438918814637,
+ "reached_best_known": false,
+ "time_to_best": null,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 1933.430210853811,
+ "best_assignment": [
+  0,
+  1,
+  1,
+  2,
+  2,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  2,
+  1,
+  2,
+  2,
+  2,
+  1,
+  1,
+  0,
+  1,
+  2,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  2,
+  2,
+  1,
+  1,
+  0,
+  0,
+  1,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "curve": [
+  [
+   0.00270041695330292,
+   2217.2059709539662
+  ],
+  [
+   0.005458083003759384,
+   2125.6262906013403
+  ],
+  [
+   0.01614966697525233,
+   2031.0400549663
+  ],
+  [
+   0.1716415829723701,
+   1977.5254617748205
+  ],
+  [
+   0.32828937494196,
+   1933.430210853811
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 1933.430210853811,
+ "wall_s": 1.0013578749494627,
+ "overrun_s": 0.0013578749494627118,
+ "grace_s": 0.055,
+ "stopped_early": false,
+ "setup_s": 0.0005225000204518437,
+ "levels": [
+  {
+   "sweeps": 100,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0021792909828945994
+  },
+  {
+   "sweeps": 200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.002755416091531515
+  },
+  {
+   "sweeps": 400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.004089624970220029
+  },
+  {
+   "sweeps": 800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.006597875035367906
+  },
+  {
+   "sweeps": 1600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.01166524994187057
+  },
+  {
+   "sweeps": 3200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.02182979101780802
+  },
+  {
+   "sweeps": 6400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.04158570896834135
+  },
+  {
+   "sweeps": 12800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0804069999139756
+  },
+  {
+   "sweeps": 25600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.15664375002961606
+  },
+  {
+   "sweeps": 51200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.31081175000872463
+  },
+  {
+   "sweeps": 53504,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.3219444580608979
+  },
+  {
+   "sweeps": 5825,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.03795758401975036
+  },
+  {
+   "sweeps": 136,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0023427499691024423
+  }
+ ],
+ "lam": "per_vehicle"
+}

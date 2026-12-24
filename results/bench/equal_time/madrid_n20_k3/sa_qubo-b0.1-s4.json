@@ -1,0 +1,132 @@
+{
+ "instance": "madrid_n20_k3",
+ "n": 20,
+ "method": "sa_qubo",
+ "budget_s": 0.1,
+ "replica": 4,
+ "seed": 1453181102,
+ "threads": 1,
+ "best_known": 876.2694586784021,
+ "best_known_proven": true,
+ "ratio": 1.0082984374920019,
+ "reached_best_known": false,
+ "time_to_best": null,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 883.5411260073952,
+ "best_assignment": [
+  1,
+  2,
+  0,
+  2,
+  2,
+  2,
+  1,
+  0,
+  0,
+  1,
+  0,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  2
+ ],
+ "curve": [
+  [
+   0.0011500840773805976,
+   895.1229966985184
+  ],
+  [
+   0.03434354206547141,
+   883.5411260073952
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 883.5411260073952,
+ "wall_s": 0.10034908400848508,
+ "overrun_s": 0.00034908400848507326,
+ "grace_s": 0.010000000000000002,
+ "stopped_early": false,
+ "setup_s": 0.0002317089820280671,
+ "levels": [
+  {
+   "sweeps": 100,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0009191670687869191
+  },
+  {
+   "sweeps": 200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0011081249685958028
+  },
+  {
+   "sweeps": 400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.001689791097305715
+  },
+  {
+   "sweeps": 800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0024074158864095807
+  },
+  {
+   "sweeps": 1600,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.0044111249735578895
+  },
+  {
+   "sweeps": 3200,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.008038208005018532
+  },
+  {
+   "sweeps": 6400,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.015528750023804605
+  },
+  {
+   "sweeps": 12800,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.029518499970436096
+  },
+  {
+   "sweeps": 14101,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.03242729196790606
+  },
+  {
+   "sweeps": 1449,
+   "reads": 8,
+   "reads_done": 8,
+   "feasible": 8,
+   "wall_s": 0.004050791030749679
+  }
+ ],
+ "lam": "per_vehicle"
+}

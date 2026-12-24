@@ -1,0 +1,47 @@
+{
+ "lam_critical": 199.98270671324872,
+ "certified": true,
+ "iterations": [
+  {
+   "status": "OPTIMAL",
+   "cost": 0.0,
+   "violations": 8,
+   "energy": 0.0,
+   "wall_s": 0.003842958016321063,
+   "lam": 0.0
+  },
+  {
+   "status": "OPTIMAL",
+   "cost": 81.39886086433808,
+   "violations": 4,
+   "energy": 417.5638755227369,
+   "wall_s": 0.10741499997675419,
+   "lam": 84.04125366459971
+  },
+  {
+   "status": "OPTIMAL",
+   "cost": 293.3757630811283,
+   "violations": 2,
+   "energy": 588.8413473073581,
+   "wall_s": 0.3653613750357181,
+   "lam": 147.7327921131149
+  },
+  {
+   "status": "OPTIMAL",
+   "cost": 472.34732260354895,
+   "violations": 1,
+   "energy": 661.8244557213836,
+   "wall_s": 0.6027796670095995,
+   "lam": 189.47713311783468
+  },
+  {
+   "status": "OPTIMAL",
+   "cost": 672.3300293167977,
+   "violations": 0,
+   "energy": 672.3300293167977,
+   "wall_s": 0.45656391605734825,
+   "lam": 199.98270671324872
+  }
+ ],
+ "best_cost": 672.3300293167977
+}

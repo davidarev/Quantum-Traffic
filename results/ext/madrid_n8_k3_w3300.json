@@ -1,0 +1,22 @@
+{
+ "best_cost": 369.1510025733887,
+ "proven": true,
+ "source": "enumeration",
+ "assignment": [
+  1,
+  0,
+  2,
+  1,
+  2,
+  0,
+  2,
+  0
+ ],
+ "n_optimal": 1,
+ "selfish_cost": 1794.6517670999788,
+ "lam_critical": 117.44920706944004,
+ "lam_maxmin": 512.569940379999,
+ "n_qubits": 40,
+ "max_chain": 3,
+ "excluded": null
+}

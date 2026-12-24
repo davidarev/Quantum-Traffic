@@ -1,0 +1,31 @@
+{
+ "instance": "madrid_n6_k3",
+ "solver": "cpsat",
+ "time_limit_s": 30,
+ "workers": 8,
+ "hint": "greedy_ls",
+ "seed": 1353259512,
+ "total_s": 0.0073246670654043555,
+ "reads": 1,
+ "status": "OPTIMAL",
+ "cost": 268.6595526330998,
+ "lower_bound": 268.6589,
+ "gap": 2.4292197816136974e-06,
+ "wall_s": 0.006133542046882212,
+ "n_pairs": 90,
+ "costs": [
+  268.659553
+ ],
+ "violations": [
+  0
+ ],
+ "best_cost": 268.6595526330998,
+ "best_assignment": [
+  1,
+  0,
+  1,
+  2,
+  2,
+  0
+ ]
+}

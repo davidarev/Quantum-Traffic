@@ -1,0 +1,10 @@
+{
+  "n_vehiculos": 6,
+  "k_rutas": 3,
+  "lambda": 748.4881541502355,
+  "t_begin_s": 3900,
+  "ventana_s": 300,
+  "dia": "2026-10-27",
+  "hora_inicio": "07:30 + t",
+  "coste_egoista": 757.388175507665
+}

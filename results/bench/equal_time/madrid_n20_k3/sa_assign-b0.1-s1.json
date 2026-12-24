@@ -1,0 +1,89 @@
+{
+ "instance": "madrid_n20_k3",
+ "n": 20,
+ "method": "sa_assign",
+ "budget_s": 0.1,
+ "replica": 1,
+ "seed": 1895195528,
+ "threads": 1,
+ "best_known": 876.2694586784021,
+ "best_known_proven": true,
+ "ratio": 1.0,
+ "reached_best_known": true,
+ "time_to_best": 0.028316750074736774,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 876.2694586784021,
+ "best_assignment": [
+  1,
+  0,
+  1,
+  2,
+  2,
+  0,
+  1,
+  2,
+  0,
+  1,
+  0,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  2
+ ],
+ "curve": [
+  [
+   0.0020479580853134394,
+   891.9861385847946
+  ],
+  [
+   0.01337529206648469,
+   883.5411260073952
+  ],
+  [
+   0.028316750074736774,
+   876.2694586784021
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 876.2694586784021,
+ "wall_s": 0.02831887500360608,
+ "overrun_s": 0.0,
+ "grace_s": 0.010000000000000002,
+ "stopped_early": true,
+ "setup_s": 9.91669949144125e-05,
+ "levels": [
+  {
+   "sweeps": 10,
+   "sweeps_done": 10,
+   "reads": 8,
+   "wall_s": 0.0019497500034049153
+  },
+  {
+   "sweeps": 20,
+   "sweeps_done": 20,
+   "reads": 8,
+   "wall_s": 0.0037745420122519135
+  },
+  {
+   "sweeps": 40,
+   "sweeps_done": 40,
+   "reads": 8,
+   "wall_s": 0.00754983292426914
+  },
+  {
+   "sweeps": 80,
+   "sweeps_done": 80,
+   "reads": 8,
+   "wall_s": 0.014940374996513128
+  }
+ ]
+}

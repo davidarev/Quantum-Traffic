@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<title>Tráfico cuántico: Madrid en un procesador de recocido</title>
+<meta name="description" content="Repartir coches por Madrid como problema QUBO: datos reales, un procesador cuántico de D-Wave, buenos algoritmos clásicos y una conclusión honesta.">
+<link rel="canonical" href="https://quantum.davidarevalo.com/traffic/">
+<link rel="alternate" hreflang="es" href="https://quantum.davidarevalo.com/traffic/">
+<link rel="alternate" hreflang="en" href="https://quantum.davidarevalo.com/traffic/en/">
+<link rel="alternate" hreflang="x-default" href="https://quantum.davidarevalo.com/traffic/">
+<script src="js/lang.js"></script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#06191F">
+<link rel="preload" href="fonts/saira-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body id="top">
+<header class="top"><div class="wrap"><a class="brand" href="#top">quantum-traffic</a>
+<nav aria-label="Secciones"><a href="#juega">Juega</a><a href="#formula">Fórmula</a><a href="#chip">Chip</a><a href="#resultados">Resultados</a><a href="#sumo">Simulador</a><a href="#conclusiones">Conclusiones</a></nav>
+<a class="lang" id="lang-switch" href="en/" lang="en" hreflang="en" aria-label="ESP · Cambiar el idioma a inglés"><span class="code" aria-hidden="true"><b>[</b>ESP<b>]</b></span><span class="flagbox" aria-hidden="true"><svg viewBox="0 0 45 30"><rect width="45" height="30" fill="#AA151B"/><rect y="7.5" width="45" height="15" fill="#F1BF00"/></svg></span></a>
+</div></header>
+<main>
+<section class="hero">
+  <div class="stage"><canvas id="flow" role="img" aria-label="Mapa en 3D de Madrid: cien coches por la ruta más rápida entre las 08:30 y las 08:40"></canvas></div>
+  <div class="wrap copy">
+    <h1>Si todos cogen la ruta rápida, deja de ser rápida</h1>
+    <p class="lead">Cien coches de la hora punta de Madrid, cada uno por su mejor ruta. Repartirlos es un problema combinatorio: lo resolví en un procesador cuántico real y con algoritmos clásicos. Aquí está lo que salió, también lo que no funcionó.</p>
+  </div>
+  <div class="wrap console">
+    <dl class="gauges"><div><dt>Hora</dt><dd id="clock">08:32</dd></div><div><dt>Circulando</dt><dd id="live">0</dd></div><div class="amber"><dt>Pegados a otro</dt><dd id="close">0</dd></div></dl>
+    <p class="key" id="key">La altura es el tiempo: cada coche va por la calle y deja un hilo que sube. En ámbar, dos coches en el mismo sitio a la misma hora. Arrastra para girar.</p>
+    <div class="row"><div class="seg" id="hero-view" role="radiogroup" aria-label="Vista"></div><button id="play" type="button">Pausar</button></div>
+  </div>
+</section>
+
+<section id="juega"><div class="wrap">
+  <div class="head"><h2>Seis coches, tres rutas, 729 repartos</h2>
+  <p class="lead">Todos salen de la zona de Alfonso XII. La ruta A es la más rápida de cada uno; B y C dan un rodeo. El coste suma los segundos de rodeo y una penalización por cada momento en que dos coches van demasiado cerca.</p></div>
+  <div class="cols flip">
+    <figure><div class="stage"><canvas id="game" role="img" aria-label="Rutas elegidas para los seis coches y puntos de conflicto"></canvas><div class="seg over" id="game-view" role="radiogroup" aria-label="Vista"></div></div>
+    <figcaption>La altura es el tiempo: cada hilo empieza arriba, en la salida, y baja hasta la llegada, donde está el número del coche. Cada luz ámbar es un momento en que dos coches van demasiado cerca; cuanto mayor, más penaliza. Dos hilos que se cruzan en el mapa a distinta altura no chocan: pasan a distinta hora.</figcaption></figure>
+    <div>
+      <div aria-live="polite"><div class="big"><span id="cost"></span><small>de coste</small></div><div class="meter"><i id="bar"></i></div><p id="verdict"></p></div>
+      <ul class="cars" id="cars"></ul>
+      <div class="row"><button id="g-self" type="button">Todos por la A</button><button id="g-solve" type="button">Que lo resuelva un algoritmo</button></div>
+      <p class="small" id="solve-note">Es recocido simulado en tu navegador. No se llama a ningún ordenador cuántico.</p>
+    </div>
+  </div>
+</div></section>
+
+<div class="cold">
+<section id="formula"><div class="wrap">
+  <div class="head"><h2>El tráfico, en una matriz</h2>
+  <p class="lead">Una variable por cada pareja de coche y ruta: 18 en total, a 1 si el coche va por ahí. Cada casilla dice cuánto cuesta que dos variables estén encendidas a la vez.</p></div>
+  <div class="cols">
+    <div>
+      <p>El procesador no entiende la regla «cada coche, una sola ruta». Hay que pagarla dentro de la matriz: una penalización λ que castiga coger dos rutas o ninguna.</p>
+      <p>Sube λ y mira la matriz. El rango del hardware es fijo, así que cuanto más pesa la regla, menos se distinguen los costes del tráfico.</p>
+      <label class="dial" for="lam">λ = <span id="lamv"></span> s</label>
+      <input type="range" id="lam" min="0" max="1000" step="1" value="146">
+      <div class="row" id="lamp"></div>
+      <dl class="stats"><div><dt>Mayor conflicto</dt><dd id="hmax"></dd></div><div><dt>Conflicto mediano</dt><dd id="hmed"></dd></div><div><dt>Ruido (supuesto)</dt><dd>≈ 1–2 %</dd></div></dl>
+      <figcaption>Los dos primeros, en % del acoplo máximo del chip si la regla llena todo el rango. En la máquina real las cadenas de qubits comprimen aún más.</figcaption>
+    </div>
+    <figure><canvas id="heat" class="heat" role="img" aria-label="Mapa de calor de la matriz QUBO de 18 por 18"></canvas>
+    <figcaption id="heatcap">Pasa el cursor por una casilla para ver qué coches chocan y cuántas veces.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="chip"><div class="wrap">
+  <div class="head"><h2>Dieciocho variables, 32 qubits</h2>
+  <p class="lead">Cada segmento es un qubit del Advantage2; solo se conectan los que se cruzan o se siguen. Como no hay cables entre todos, algunas variables se reparten en cadenas de dos o tres qubits.</p></div>
+  <div class="cols flip">
+    <figure><canvas id="chipc" role="img" aria-label="Los 4.547 qubits del chip con los 32 usados resaltados"></canvas>
+    <div class="row" style="margin-top:14px"><button id="zoom" type="button" aria-pressed="false">Ver el chip entero</button></div>
+    <figcaption id="chipcap"></figcaption></figure>
+    <div>
+      <h3>Lo que devuelve la máquina de verdad</h3>
+      <p>No da una respuesta: da miles de lecturas, cada una un reparto posible. Estas son 2.000 por configuración, medidas en diciembre de 2026.</p>
+      <div class="row" id="csb" role="radiogroup" aria-label="Fuerza de las cadenas"></div>
+      <div class="row" id="lamb" role="radiogroup" aria-label="Valor de λ" style="margin-top:10px"></div>
+      <div id="hist" style="margin-top:24px"></div>
+      <p id="histnote" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="resultados"><div class="wrap">
+  <div class="head"><h2>¿Gana el cuántico? No</h2>
+  <p class="lead">Con seis coches la QPU encuentra el óptimo. También lo hace un portátil, probando las 729 combinaciones en una décima de milisegundo. Con veinte coches la QPU lo encontró en 1 de 42.000 lecturas; con cincuenta o más, nunca.</p></div>
+  <div class="half">
+    <div><h3>Distancia al mejor reparto conocido</h3><div id="c-quality"></div></div>
+    <div><h3>Lecturas en las que cada coche tiene exactamente una ruta</h3><div id="c-feas"></div></div>
+  </div>
+  <figcaption>Primera campaña: 1.000 lecturas por cada combinación de ajustes. El óptimo de veinte coches apareció después, con cadenas mejor ajustadas y más lecturas.</figcaption>
+  <div class="cols gap"><div id="d-text"></div><figure><div id="d-chart"></div><figcaption id="d-cap"></figcaption></figure></div>
+</div></section>
+
+</div>
+<section id="sumo"><div class="wrap">
+  <div class="head"><h2>¿Y se llega antes?</h2><p class="lead" id="sumo-lead"></p></div>
+  <div class="half" id="sim"></div>
+  <div class="transport"><button id="sim-play" type="button">Pausar</button><output id="sim-time">08:45</output><input type="range" id="sim-t" min="0" max="3200" step="1" value="900" aria-label="Hora de la simulación"><div class="seg" id="sim-view" role="radiogroup" aria-label="Vista"></div></div>
+  <figcaption class="wide" id="sim-cap"></figcaption>
+  <div class="cols flip gap"><figure><h3>Cambio en el tiempo medio de viaje frente a «todos por la rápida»</h3><div id="sumo-chart"></div><figcaption id="sumo-cap"></figcaption></figure><div id="sumo-text"></div></div>
+</div></section>
+
+<section id="conclusiones"><div class="wrap">
+  <div class="head"><h2>Lo que me llevo</h2></div>
+  <ul class="list" id="concl"></ul>
+  <div class="limits"><h3>Límites</h3><p>Las instancias son grupos escogidos por ser conflictivos, no coches cualquiera. El coste de la QUBO se calcula en flujo libre. La red simulada solo aguanta una parte del tráfico real antes de bloquearse. Todo se midió en un solo procesador.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Basado en Rusnáková, Chovanec y Gazda, <a href="https://arxiv.org/abs/2510.06053">arXiv:2510.06053</a>. Mapa © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Datos de tráfico: Portal de datos abiertos del Ayuntamiento de Madrid. Esta página es estática: ningún botón llama a D-Wave.</div></footer>
+<div class="tip" id="tip" role="status"></div>
+</body>
+</html>

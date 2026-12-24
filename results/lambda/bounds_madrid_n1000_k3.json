@@ -1,0 +1,23 @@
+{
+ "instance": "madrid_n1000_k3",
+ "n": 1000,
+ "lam_current": 2069.9294991321394,
+ "lam_maxmin": 1054.3937962474126,
+ "lam_per_vehicle_median": 290.01028596564254,
+ "lam_per_vehicle_max": 1054.3937962474126,
+ "n_vehicles_lam_zero": 2,
+ "lam_critical": null,
+ "lam_critical_certified": null,
+ "hw_factor_current": 1034.9647495660697,
+ "hw_Jcost_median_current": 0.003036775623449612,
+ "hw_Jcost_frac_below_0.01_current": 0.8439606165387095,
+ "hw_h_max_current": 1.5193717505730249,
+ "hw_factor_maxmin": 527.6968981237063,
+ "hw_Jcost_median_maxmin": 0.005955986729857714,
+ "hw_Jcost_frac_below_0.01_maxmin": 0.6715407607103089,
+ "hw_h_max_maxmin": 2.0186367508976533,
+ "hw_factor_per_vehicle": 527.6968981237063,
+ "hw_Jcost_median_per_vehicle": 0.005955986729857714,
+ "hw_Jcost_frac_below_0.01_per_vehicle": 0.6715407607103089,
+ "hw_h_max_per_vehicle": 1.8813992505911024
+}

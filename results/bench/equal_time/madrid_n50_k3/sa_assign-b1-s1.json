@@ -1,0 +1,155 @@
+{
+ "instance": "madrid_n50_k3",
+ "n": 50,
+ "method": "sa_assign",
+ "budget_s": 1.0,
+ "replica": 1,
+ "seed": 977056243,
+ "threads": 1,
+ "best_known": 1790.4719611694086,
+ "best_known_proven": true,
+ "ratio": 1.0,
+ "reached_best_known": true,
+ "time_to_best": 0.966948457993567,
+ "improves_best_known": false,
+ "budget_includes": "preprocesado (QUBO/modelo/vecinos/pista) y evaluación del coste",
+ "machine": "arm64",
+ "cpu_count": 8,
+ "found": true,
+ "best_cost": 1790.4719611694086,
+ "best_assignment": [
+  1,
+  2,
+  0,
+  2,
+  2,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  2,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  2,
+  2,
+  1,
+  1,
+  0,
+  0,
+  1,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "curve": [
+  [
+   0.005997291998937726,
+   1914.3241342817512
+  ],
+  [
+   0.017177750007249415,
+   1841.662170194902
+  ],
+  [
+   0.08320854208432138,
+   1831.021435451256
+  ],
+  [
+   0.16786799998953938,
+   1819.9359243719482
+  ],
+  [
+   0.6737857920816168,
+   1801.5574722487163
+  ],
+  [
+   0.966948457993567,
+   1790.4719611694086
+  ]
+ ],
+ "late_curve": [],
+ "best_cost_any": 1790.4719611694086,
+ "wall_s": 0.9669532920233905,
+ "overrun_s": 0.0,
+ "grace_s": 0.055,
+ "stopped_early": true,
+ "setup_s": 0.00036100007127970457,
+ "levels": [
+  {
+   "sweeps": 10,
+   "sweeps_done": 10,
+   "reads": 8,
+   "wall_s": 0.0056392919505015016
+  },
+  {
+   "sweeps": 20,
+   "sweeps_done": 20,
+   "reads": 8,
+   "wall_s": 0.011179042048752308
+  },
+  {
+   "sweeps": 40,
+   "sweeps_done": 40,
+   "reads": 8,
+   "wall_s": 0.022112875012680888
+  },
+  {
+   "sweeps": 80,
+   "sweeps_done": 80,
+   "reads": 8,
+   "wall_s": 0.04391420807223767
+  },
+  {
+   "sweeps": 160,
+   "sweeps_done": 160,
+   "reads": 8,
+   "wall_s": 0.08465170802082866
+  },
+  {
+   "sweeps": 320,
+   "sweeps_done": 320,
+   "reads": 8,
+   "wall_s": 0.1686993750045076
+  },
+  {
+   "sweeps": 640,
+   "sweeps_done": 640,
+   "reads": 8,
+   "wall_s": 0.3372158750426024
+  },
+  {
+   "sweeps": 557,
+   "sweeps_done": 557,
+   "reads": 8,
+   "wall_s": 0.2931586669292301
+  }
+ ]
+}

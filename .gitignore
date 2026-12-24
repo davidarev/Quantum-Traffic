@@ -1,0 +1,49 @@
+# Entornos y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+._*
+
+# Credenciales (el token de D-Wave vive en `dwave config` o en la variable DWAVE_API_TOKEN)
+.env
+.env.*
+!.env.example
+dwave.conf
+*.token
+*.pem
+*.key
+.secrets/
+
+# Pickles: no portables e inseguros de cargar. Usar JSON o Parquet.
+*.pkl
+*.pickle
+
+# Datos pesados o descargados (se regeneran con scripts/)
+data/raw/
+data/osm/
+data/sumo/
+*.osm
+*.osm.pbf
+*.parquet
+!tests/**/*.parquet
+
+# De docs/ solo se publican los dos diagramas en claro
+docs/*
+!docs/arquitectura.png
+!docs/proceso.png
+
+# Caché del sustituto de la QPU (B5): reproducible con scripts/10_campana_qpu.py --predict (≈ 25 min)
+results/qpu/sim/
