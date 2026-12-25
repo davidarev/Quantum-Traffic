@@ -5,6 +5,9 @@ solvers clásicos y *quantum annealing* (D-Wave), sobre datos realistas de Madri
 
 **Demo interactiva: <https://quantum.davidarevalo.com/traffic/>**
 
+Proyecto de [David Arévalo](https://github.com/davidarev), con la colaboración de Miguel Moscardó Marichalar
+([LinkedIn](https://www.linkedin.com/in/miguel-moscardo-marichalar/) · [GitHub](https://github.com/miguelmoscardom)).
+
 Basado en: R. Rusnáková, M. Chovanec y J. Gazda, *Quantum Annealing for Realistic Traffic Flow
 Optimization: Clustering and Data-Driven QUBO*, [arXiv:2510.06053](https://arxiv.org/abs/2510.06053).
 
